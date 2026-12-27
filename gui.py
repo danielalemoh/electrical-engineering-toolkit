@@ -6,9 +6,11 @@ import math
 
 class EngineeringToolkit:
 
+
     def __init__(self, root):
         self.root = root
         self.root.title("Electrical Engineering Toolkit v2.3")
+        # Stable Release - Version 2.3
         self.root.geometry("1150x750")
         self.root.minsize(950, 600)
 
